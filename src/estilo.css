@@ -1,0 +1,35 @@
+.root {
+    -fx-background-color: #121214;
+}
+
+.text-field {
+    -fx-background-color: #202024;
+    -fx-text-fill: #e1e1e6;
+    -fx-prompt-text-fill: #555558;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-border-color: #2e2e32;
+    -fx-border-width: 1;
+    -fx-padding: 6 10;
+    -fx-font-size: 13px;
+}
+
+.button {
+    -fx-background-color: #4e82ea;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8 20;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #3a6fd8;
+}
+
+.label {
+    -fx-text-fill: #e1e1e6;
+    -fx-font-size: 13px;
+}
